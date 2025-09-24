@@ -1,0 +1,10 @@
+scikit-learn
+pandas
+numpy
+matplotlib
+seaborn
+scapy
+joblib
+pyshark
+flask  # optional for UI
+streamlit  # optional for dashboard
